@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+:root {
+  --brand-primary: #4f46e5;
+  --brand-primary-hover: #4338ca;
+  --brand-tint: #f5f3ff;
+  --brand-tint-border: #e0e7ff;
+  --surface: #ffffff;
+  --surface-muted: #f8f7ff;
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --border-subtle: #e5e7eb;
+}
+
+html,
+body {
+  background-color: var(--surface);
+  color: var(--text-primary);
+  font-family:
+    "Pretendard Variable",
+    "Pretendard",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Apple SD Gothic Neo",
+    "Malgun Gothic",
+    "Segoe UI",
+    sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 가로 스크롤바 숨김 유틸 (필터 바 등) */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
